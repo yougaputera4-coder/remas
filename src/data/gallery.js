@@ -1,0 +1,68 @@
+export const gallery = [
+  {
+    id: 1,
+    title: "Kajian Malam Jumat",
+    category: "Kajian",
+    date: "12 Juli 2026",
+    description: "Suasana kajian rutin malam Jumat yang dihadiri puluhan remaja masjid.",
+    image: "https://images.unsplash.com/photo-1585036156171-384164a8c675?w=800&q=80",
+  },
+  {
+    id: 2,
+    title: "Pembagian Sembako",
+    category: "Sosial",
+    date: "3 Juni 2026",
+    description: "Tim REMAS membagikan paket sembako kepada warga kurang mampu.",
+    image: "https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800&q=80",
+  },
+  {
+    id: 3,
+    title: "Buka Puasa Bersama",
+    category: "Ramadhan",
+    date: "18 Maret 2026",
+    description: "Momen kebersamaan berbuka puasa bersama jamaah dan anggota REMAS.",
+    image: "https://images.unsplash.com/photo-1554931670-4919933aa2ea?w=800&q=80",
+  },
+  {
+    id: 4,
+    title: "Festival Islami 2025",
+    category: "Event",
+    date: "22 Oktober 2025",
+    description: "Rangkaian lomba dan pentas seni islami dalam Festival Islami tahunan.",
+    image: "https://images.unsplash.com/photo-1519452575417-564c1401ecc0?w=800&q=80",
+  },
+  {
+    id: 5,
+    title: "Rihlah Kebersamaan",
+    category: "Kebersamaan",
+    date: "5 Mei 2026",
+    description: "Perjalanan rihlah anggota REMAS untuk mempererat ukhuwah dan silaturahmi.",
+    image: "https://images.unsplash.com/photo-1470163395405-a6f26cfaa1f9?w=800&q=80",
+  },
+  {
+    id: 6,
+    title: "Tadarus Bersama",
+    category: "Ramadhan",
+    date: "20 Maret 2026",
+    description: "Kegiatan tadarus Al-Qur'an bersama setiap malam selama bulan Ramadhan.",
+    image: "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=800&q=80",
+  },
+  {
+    id: 7,
+    title: "Pelatihan Kaderisasi",
+    category: "Kajian",
+    date: "9 Januari 2026",
+    description: "Pelatihan kepemimpinan dan manajemen organisasi bagi calon pengurus baru.",
+    image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&q=80",
+  },
+  {
+    id: 8,
+    title: "Santunan Yatim",
+    category: "Sosial",
+    date: "14 Februari 2026",
+    description: "Penyerahan santunan kepada anak-anak yatim di lingkungan sekitar masjid.",
+    image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+  },
+];
+
+export const galleryCategories = ["Semua", "Kajian", "Sosial", "Ramadhan", "Event", "Kebersamaan"];
